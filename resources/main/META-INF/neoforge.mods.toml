@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="splashdynamics"
+version="1.0.0"
+displayName="Splash Dynamics"
+authors="Splash Dynamics"
+description='''
+Vanilla-style dynamic water splashes for living entities, dropped items,
+projectiles and fishing bobbers.
+'''
+
+[[dependencies.splashdynamics]]
+modId="neoforge"
+type="required"
+versionRange="[21.11.48,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.splashdynamics]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.11]"
+ordering="NONE"
+side="BOTH"
